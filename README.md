@@ -71,6 +71,12 @@ set the right numbers. It only changes that book.
 **Omnibus editions** (books 1–3 of a series in one file) are split into their books, so the bottom of the page
 shows *Book 2 · Chapter 3 of 25*, and each book counts and syncs as its own book.
 
+## Backups
+
+Settings → Library → **Back up…** saves your settings, places, highlights and ratings to one file; **Restore…**
+brings them back (after a reinstall or on a new PC). A backup is also saved every week in
+`Documents\Archivist Prime Backups`.
+
 ## Syncing (optional)
 
 Nothing leaves your computer unless you turn it on in Settings → **Sync**.
