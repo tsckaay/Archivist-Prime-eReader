@@ -41,6 +41,13 @@ in the store's own app.
 
 ## Reading
 
+- **Right-click a book** for more: mark it read or unread, rate it, put it on a Hardcover shelf (Want to Read,
+  Currently Reading, Paused, Did Not Finish…), fix its Hardcover match, or remove it.
+- **Ratings:** when you finish a book, the app asks for stars and an optional review, and puts them on your
+  Archivist Prime shelf (and the club reading, if you read it with the club).
+- **Highlights and notes:** select text to highlight it or add a note. ✎ at the top (or H) lists them, and you can
+  export them. They stay on your computer.
+
 - Click or tap the right or left edge of the page, use the arrow keys, or scroll the mouse wheel to turn pages.
 - **]** next chapter, **[** previous chapter, **T** the chapter list, **M** the menu, **Esc** back to your books.
 - The menu (or **⚙**) has the theme (light, sepia, dark), text size, font, line spacing and margins. The fonts
