@@ -27,8 +27,11 @@ The first time you open the app it asks where your books are:
 - **I don't use Calibre**: the app keeps your library for you, in `Documents\Archivist Prime Library`. Drag
   e-book files onto the window, or click **Add books…**. The title, author, series and cover come from the book
   itself. Right-click a book to remove it.
-- **I use Calibre**: pick your Calibre library folder (the one with `metadata.db` in it). The app only reads it
-  and never changes it. Dragging books onto the window adds them through Calibre (close Calibre first).
+- **I use Calibre**: pick your Calibre library folder (the one with `metadata.db` in it). Dragging books onto the
+  window adds them through Calibre, and right-clicking a book can remove it from Calibre (it goes to Calibre's
+  trash bin for 14 days). Close Calibre first for either.
+- **Kobo readers**: if your Kobo's progress shows up in Calibre (for example with the Kobo Utilities plugin), the
+  app sees it. Opening a book where your Kobo is further along asks whether to jump there.
 
 You can switch later in Settings → **Library**.
 
