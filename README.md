@@ -32,7 +32,7 @@ The first time you open the app it asks where your books are:
   trash bin for 14 days). Close Calibre first for either.
 - **Kobo readers**: if your Kobo's progress shows up in Calibre (for example with the Kobo Utilities plugin), the
   app sees it. Opening a book where your Kobo is further along asks whether to jump there. You can also tick
-  Settings → Library → *When my Kobo is plugged in…* to read progress straight from the Kobo over USB.
+  Settings → Library → *When my Kobo is plugged in…* to read progress straight from the Kobo over USB, and right-click a book → *Send to Kobo* to copy it over.
 
 You can switch later in Settings → **Library**.
 
