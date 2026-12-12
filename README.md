@@ -33,6 +33,8 @@ The first time you open the app it asks where your books are:
 - **Kobo readers**: if your Kobo's progress shows up in Calibre (for example with the Kobo Utilities plugin), the
   app sees it. Opening a book where your Kobo is further along asks whether to jump there. You can also tick
   Settings → Library → *When my Kobo is plugged in…* to read progress straight from the Kobo over USB, and right-click a book → *Send to Kobo* to copy it over.
+- **Kindle readers**: right-click a book → *Send to Kindle* to copy it over (EPUBs are converted for the Kindle,
+  which needs Calibre installed).
 
 You can switch later in Settings → **Library**.
 
