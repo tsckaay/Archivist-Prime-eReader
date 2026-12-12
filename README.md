@@ -17,7 +17,8 @@ and on Hardcover by itself.
 
 **Updates are automatic.** The app checks for new versions while it's open. When one is ready, a bar at the top
 says so: click **Restart to update** and the app closes and reopens a few seconds later, already updated. Or do
-nothing, and it updates quietly the next time you close it. Settings (⚙) → **Updates** shows your version.
+nothing, and it updates quietly the next time you close it. Settings (⚙) → **Updates** shows your version and
+**What's new**. Want new things sooner? Tick *Get early test versions* there (they may have rough edges).
 
 ## Your books
 
