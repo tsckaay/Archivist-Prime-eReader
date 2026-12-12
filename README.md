@@ -81,7 +81,9 @@ window that opens. From then on:
 
 **Hardcover:** click **Connect Hardcover** and **Approve** in the browser. No account keys or setup needed. Books
 you read are marked *Currently reading*, your page is kept up to date, and they're marked *Read* at the end. If
-the app isn't sure which Hardcover book yours is, it asks you to pick it in Settings → Sync instead of guessing.
+the app can't find the book, or only finds a version hardly anyone has on Hardcover (often a duplicate), it asks
+you when you open the book instead of guessing, and nothing is sent until you answer. You can change a match any
+time in Settings → Sync.
 
 ## Questions
 
