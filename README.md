@@ -19,6 +19,8 @@ and on Hardcover by itself.
 says so: click **Restart to update** and the app closes and reopens a few seconds later, already updated. Or do
 nothing, and it updates quietly the next time you close it. Settings (⚙) → **Updates** shows your version and
 **What's new**. Want new things sooner? Tick *Get early test versions* there (they may have rough edges).
+Every new version, test ones included, is also posted in the **early editions** forum in our Discord server, with
+what changed: reply there to talk about it or say what broke.
 
 ## Your books
 
@@ -103,7 +105,7 @@ time in Settings → Sync.
 
 ## Questions
 
-Ask in the book club's Discord server.
+Ask in the book club's Discord server. Bugs in a new version: reply to its post in the **early editions** forum.
 
 ## What's new
 
