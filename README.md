@@ -55,8 +55,9 @@ in the store's own app.
 
 - Click or tap the right or left edge of the page, use the arrow keys, or scroll the mouse wheel to turn pages.
 - **]** next chapter, **[** previous chapter, **T** the chapter list, **M** the menu, **Esc** back to your books.
-- The menu (or **⚙**) has the theme (light, sepia, dark), text size, font, line spacing and margins. The fonts
-  include **OpenDyslexic**, which some people with dyslexia find easier to read.
+- The menu (or **⚙**) has the theme (light, sepia, dark), text size, font, line, letter and word spacing and
+  margins. The fonts include **Atkinson Hyperlegible**, **Lexend**, **Andika** and **OpenDyslexic**, which some
+  people with dyslexia or low vision find easier to read.
 - Your place is saved in every book. The bottom of the page shows *Chapter 3 of 25* and how far in you are.
 
 ### Page turner
@@ -111,4 +112,5 @@ Ask in the book club's Discord server. Bugs in a new version: reply to its post 
 
 Each version's changes are listed on the [releases page](https://github.com/tsckaay/Archivist-Prime-eReader/releases).
 
-OpenDyslexic is by Abbie Gonzalez, used under the SIL Open Font License 1.1.
+The reading fonts are used under the SIL Open Font License 1.1: OpenDyslexic by Abbie Gonzalez, Atkinson Hyperlegible
+by the Braille Institute of America, Lexend by the Lexend Project Authors and Andika by SIL International.
